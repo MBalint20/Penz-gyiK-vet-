@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:16
+    container_name: szakdolgozat-postgres
+    environment:
+      POSTGRES_DB: szakdolgozat
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-app123}
+    ports:
+      - "5432:5432"
+    volumes:
+      - szakdolgozat_pgdata:/var/lib/postgresql/data
+
+volumes:
+  szakdolgozat_pgdata:

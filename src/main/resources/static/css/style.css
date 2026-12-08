@@ -1,0 +1,78 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+.top-nav {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.nav-link.active {
+    color: #2563eb !important;
+    border-bottom: 2px solid #2563eb;
+    font-weight: 600;
+}
+
+.sidebar-btn {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 45px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+    border: none !important;
+    padding: 10px 16px !important;
+}
+
+.sidebar-btn:hover {
+    background-color: #cbd5e1;
+    color: #ffffff;
+}
+
+.card-summary {
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.card-balance {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.card-income {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.card-expense {
+    background-color: #ffe4e6;
+    color: #9f1239;
+}
+
+.dashboard-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+    padding: 20px;
+    height: 100%;
+}
+
+.table-custom th {
+    color: #64748b;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.chart-container-pie {
+    max-width: 260px;
+    margin: auto;
+}
