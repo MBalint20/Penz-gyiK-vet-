@@ -19,4 +19,4 @@ docker compose up -d
 ```
 Elérés: http://localhost:8080 (a bejelentkezés a főoldalon, a jobb felső gombbal)
 
-Opcionális: `DB_PASSWORD` környezeti változóval felülírható az adatbázis jelszava.
+Opcionális: `DB_PASSWORD` környezeti változóval felülírható az adatbázis jelszava.# Penz-gyiK-vet-
